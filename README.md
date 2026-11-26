@@ -1,79 +1,70 @@
-<img align="right" width="300" alt="workspace" src="tenor_setup.gif" />
+<a href="https://krunal-ctrl.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/bit-dark.svg" />
+    <img align="right" width="220" alt="Bit, a line-art satellite mascot" src="assets/bit-light.svg" />
+  </picture>
+</a>
 
-# Krunal Jethva
+# Hey, I'm Krunal! 👋
 
-### Software Engineer · `.NET` · `Angular` · `Cloud` 🛰️
+Software engineer, .NET & Angular builder, occasional satellite listener.
 
-Building calm, well-crafted software — enterprise systems by day, a satellite ground station by night.
+> Beep boop! I'm **Bit**, the satellite Krunal's [ground station](https://krunal-ctrl.github.io/blog/ground) keeps trying to hear.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-krunal--ctrl.github.io-4F3BFF?style=flat-square&logo=rocket&logoColor=white)](https://krunal-ctrl.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-4F3BFF?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krunal-jethva)
-[![Twitter](https://img.shields.io/badge/Twitter-4F3BFF?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/jethva_krunal)
-[![Instagram](https://img.shields.io/badge/Instagram-4F3BFF?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/krunal_jethva_14)
-[![Email](https://img.shields.io/badge/Email-4F3BFF?style=flat-square&logo=gmail&logoColor=white)](mailto:krunaljethva90@gmail.com)
+**[Website](https://krunal-ctrl.github.io)** · [Email](mailto:krunaljethva90@gmail.com) · [LinkedIn](https://www.linkedin.com/in/krunal-jethva) · [Twitter](https://twitter.com/jethva_krunal) · [Instagram](https://instagram.com/krunal_jethva_14) · [Résumé](https://krunal-ctrl.github.io/Krunal_Jethva_resume.pdf)
 
----
+### A brief timeline
 
-### <img alt="dev" src="Developer.gif" width="40px" align="left" /> About me
+`2018–2022` &nbsp;Computer-engineering student. Built an [airline reservation system](https://krunal-ctrl.github.io/projects) with a graph-based multi-city router, and got hooked on the backend + UI mix.
 
-- 🛰️ **Software Engineer at [Decos](https://decos.com/)** — building on **.NET** & **Angular** for global clients
-- 🧭 **4+ years** shipping mission-critical, high-performance apps — distributed systems, clean architecture, cloud
-- 🌌 Off the clock I run **[KS14NM](https://app.tinygs.com/station/KS14NM_GS@rJddqmHpQRdJUD_m)** — a home-built **TinyGS** satellite ground station listening to LoRa telemetry from low Earth orbit
-- 💬 Ask me about **microservices, clean/onion architecture, RF & space**
-- ⚡ A decision *for* something is a decision *against* something else
+`2021–2024` &nbsp;Intern to engineer at [Tark Technologies](https://tarktech.com/): .NET microservices, CQRS, AWS, and a multi-location restaurant POS.
 
----
+`2024–2025` &nbsp;Senior engineer. Mentored 7–10 developers, ran hackathons for up to 100 people, shipped secure auth and real-time messaging.
 
-### 🚀 What I'm building
+`2025–now` &nbsp;&nbsp;At [Decos](https://decos.com/en), leading an Angular 7 → 19 migration. 5+ years shipping software.
 
-| | |
-|---|---|
-| 🌐 **[Portfolio + Blog](https://krunal-ctrl.github.io)** | An Angular 20 site, prerendered to static — space-themed, light/dark aware |
-| 📡 **[Ground Station log](https://krunal-ctrl.github.io/blog/ground)** | Build notes & RF explainers from KS14NM, my DIY TinyGS station |
-| 🧠 **[DSA Notes](https://krunal-ctrl.github.io/blog/dsa)** | LeetCode, understood — each problem broken to idea, code, complexity & a hand-drawn sketch |
+**Also:** ground-station tinkerer ([KS14NM](https://app.tinygs.com/station/KS14NM_GS@rJddqmHpQRdJUD_m)), LeetCode note-taker, hackathon organiser.
 
 ---
 
-### 🛠️ Selected work
+### Latest
 
-- **Restaurant POS** — multi-location POS on **.NET microservices** + **Angular**: real-time orders, inventory, a dynamic digital-menu engine, and a custom stack-based receipt-template interpreter
-- **Online Food Ordering** — responsive ordering with real-time tracking, Firebase auth with custom claims, and Google Pay / Apple Pay
-- **Airline Reservation** — full-stack **.NET Web API** + Angular with a custom **graph algorithm** for optimal multi-city routing
-- **Conversational Chat** — WebSocket chat with automatic language translation & message persistence
+- [**KS14NM Build Plan: A Home-Built TinyGS Ground Station**](https://krunal-ctrl.github.io/blog/ground/ks14nm-tinygs-build-plan) &nbsp;`Jul 29, 2026`
+- [**What Is TinyGS? A DIY Satellite Ground Station Explainer**](https://krunal-ctrl.github.io/blog/ground/what-is-tinygs) &nbsp;`Jul 20, 2026`
+- [**Group Anagrams**](https://krunal-ctrl.github.io/blog/dsa/group-anagrams) &nbsp;`DSA`
+- [**Two Sum**](https://krunal-ctrl.github.io/blog/dsa/two-sum) &nbsp;`DSA`
+
+[All posts →](https://krunal-ctrl.github.io/blog)
+
+### Series
+
+- **[DSA Notes](https://krunal-ctrl.github.io/blog/dsa)** — LeetCode, broken down: the idea, the code, the complexity, and a hand-drawn sketch.
+- **[Ground Station](https://krunal-ctrl.github.io/blog/ground)** — Building KS14NM, a DIY TinyGS satellite ground station listening to space.
+- **[Journal](https://krunal-ctrl.github.io/blog/journal)** — Daily notes and one-offs, whatever I happen to be thinking through.
+
+### Projects
+
+**Restaurant POS System** &nbsp;`.NET` `Angular` `AWS`<br/>
+Multi-location POS on .NET microservices and Angular: real-time orders, inventory, and a dynamic digital-menu engine with configurable business logic.
+
+**Online Food Ordering Platform** &nbsp;`Angular` `Firebase`<br/>
+Real-time order tracking, kitchen notifications, Firebase auth with custom claims, plus Google Pay and Apple Pay.
+
+**Airline Reservation System** &nbsp;`.NET Web API` `Angular`<br/>
+Full-stack reservations with a custom graph algorithm for optimal multi-city flight routing.
+
+**Real-time Chat** &nbsp;`Python` `MongoDB` `WebSocket`<br/>
+WebSocket chat with automatic language translation, message persistence and authentication.
+
+[All projects →](https://krunal-ctrl.github.io/projects)
+
+### Toolbox
+
+**Languages** &nbsp;`C#` `TypeScript` `Python` `SQL` `Java`<br/>
+**Frameworks** &nbsp;`.NET` `Blazor` `EF Core` `Angular` `Flask` `Node.js`<br/>
+**Cloud & data** &nbsp;`AWS` `Azure` `GCP` `Docker` `SQL Server` `MongoDB`<br/>
+**Architecture** &nbsp;`Microservices` `CQRS` `Clean / Onion` `REST` `WebSocket`
 
 ---
 
-### 🧰 Stack
-
-**Languages**
-![C#](https://img.shields.io/badge/-C%23-14181F?style=flat-square&logo=csharp&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-14181F?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-14181F?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-14181F?style=flat-square&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-14181F?style=flat-square&logo=openjdk&logoColor=white)
-
-**Frameworks**
-![.NET](https://img.shields.io/badge/-.NET-4F3BFF?style=flat-square&logo=dotnet&logoColor=white)
-![Angular](https://img.shields.io/badge/-Angular-4F3BFF?style=flat-square&logo=angular&logoColor=white)
-![Blazor](https://img.shields.io/badge/-Blazor-4F3BFF?style=flat-square&logo=blazor&logoColor=white)
-![Flask](https://img.shields.io/badge/-Flask-4F3BFF?style=flat-square&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-4F3BFF?style=flat-square&logo=nodedotjs&logoColor=white)
-
-**Cloud & Data**
-![AWS](https://img.shields.io/badge/-AWS-10B497?style=flat-square&logo=amazonwebservices&logoColor=white)
-![GCP](https://img.shields.io/badge/-GCP-10B497?style=flat-square&logo=googlecloud&logoColor=white)
-![Azure](https://img.shields.io/badge/-Azure-10B497?style=flat-square&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-10B497?style=flat-square&logo=docker&logoColor=white)
-![SQL Server](https://img.shields.io/badge/-SQL%20Server-10B497?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-10B497?style=flat-square&logo=mongodb&logoColor=white)
-
----
-
-<div align="center">
-
-![Krunal's GitHub stats](https://github-readme-stats.vercel.app/api?username=krunal-ctrl&show_icons=true&hide_border=true&title_color=4F3BFF&icon_color=E5127D&text_color=57606a&bg_color=00000000)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=krunal-ctrl&layout=compact&hide_border=true&title_color=4F3BFF&text_color=57606a&bg_color=00000000)
-
-<sub>The sky isn't the limit — it's the start. 🌠</sub>
-
-</div>
+<sub>🟢 Transmitting from Pune, Earth · 18.52°N 73.86°E · Made with ♥ by Krunal Jethva</sub>
