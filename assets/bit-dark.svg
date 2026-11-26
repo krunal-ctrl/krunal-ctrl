@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" width="240" height="190" role="img" aria-label="Bit, a line-art satellite">
+<style>
+.l{fill:none;stroke:#e4e4e7;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.b{fill:#28282e;stroke:#e4e4e7;stroke-width:3;stroke-linejoin:round}
+.p{fill:#476788;stroke:#e4e4e7;stroke-width:3;stroke-linejoin:round}
+.g{fill:none;stroke:#e4e4e7;stroke-width:2;opacity:.55}
+.w{fill:none;stroke:#a1a1a8;stroke-width:2.5;stroke-linecap:round;opacity:0;animation:wave 2.4s ease-out infinite}
+.w2{animation-delay:.25s}.w3{animation-delay:.5s}
+.s{fill:#a1a1a8;transform-box:fill-box;transform-origin:center;animation:tw 3s ease-in-out infinite}
+.s2{animation-delay:-1s}.s3{animation-delay:-2s}
+.float{animation:float 5s ease-in-out infinite;transform-origin:120px 96px}
+.beacon{fill:#f2777a;stroke:#e4e4e7;stroke-width:3;animation:beacon 1.6s ease-in-out infinite}
+.eyes{transform-box:fill-box;transform-origin:center;animation:blink 4.5s infinite}
+.flame{fill:#ff9b54;stroke:#e4e4e7;stroke-width:2.5;stroke-linejoin:round;transform-box:fill-box;transform-origin:top center;animation:flame .35s ease-in-out infinite alternate}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-7px) rotate(-2deg)}}
+@keyframes beacon{0%,100%{fill-opacity:1}50%{fill-opacity:.35}}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes flame{from{transform:scaleY(.75)}to{transform:scaleY(1.15)}}
+@keyframes wave{0%{opacity:0}20%{opacity:1}60%,100%{opacity:0}}
+@keyframes tw{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.w{opacity:1}}
+</style>
+<path class="s" d="M24 30l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z"/>
+<path class="s s2" d="M206 22l2 4.5 4.5 2-4.5 2-2 4.5-2-4.5-4.5-2 4.5-2z"/>
+<path class="s s3" d="M214 150l2.5 5.5 5.5 2.5-5.5 2.5-2.5 5.5-2.5-5.5-5.5-2.5 5.5-2.5z"/>
+<circle class="s s2" cx="40" cy="152" r="2.2"/><circle class="s" cx="176" cy="40" r="1.8"/>
+<g class="float">
+<path class="w" d="M108 22a16 16 0 0 1 24 0"/><path class="w w2" d="M100 14a27 27 0 0 1 40 0"/><path class="w w3" d="M92 6a38 38 0 0 1 56 0"/>
+<path class="l" d="M120 62V38"/><circle class="beacon" cx="120" cy="33" r="6"/>
+<path class="l" d="M80 96h12M148 96h12"/>
+<rect class="p" x="18" y="74" width="62" height="44" rx="5"/><path class="g" d="M38.7 74v44M59.3 74v44M18 96h62"/>
+<rect class="p" x="160" y="74" width="62" height="44" rx="5"/><path class="g" d="M180.7 74v44M201.3 74v44M160 96h62"/>
+<rect class="b" x="92" y="62" width="56" height="66" rx="12"/><path class="l" d="M92 112h56"/>
+<circle cx="104" cy="120" r="2.2" fill="#e4e4e7" opacity=".6"/><circle cx="136" cy="120" r="2.2" fill="#e4e4e7" opacity=".6"/>
+<rect x="101" y="72" width="38" height="32" rx="8" fill="#1e2330" stroke="#e4e4e7" stroke-width="3"/>
+<g class="eyes"><path d="M112 82v7M128 82v7" stroke="#7ff0d8" stroke-width="4" stroke-linecap="round"/></g>
+<path d="M113 94q7 6 14 0" fill="none" stroke="#7ff0d8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="106.5" cy="95" r="2.6" fill="#f2777a" opacity=".85"/><circle cx="133.5" cy="95" r="2.6" fill="#f2777a" opacity=".85"/>
+<path class="b" d="M111 128h18l-4 10h-10z"/><path class="flame" d="M116 140q4 16 8 0z"/>
+</g>
+</svg>
