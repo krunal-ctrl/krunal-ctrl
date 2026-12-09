@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" width="240" height="190" role="img" aria-label="Bit, a line-art satellite">
+<defs><clipPath id="shade"><rect x="137.5" y="71" width="9.5" height="48"/></clipPath></defs>
 <style>
 .l{fill:none;stroke:#1d1d22;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 .b{fill:#f1ead5;stroke:#1d1d22;stroke-width:3;stroke-linejoin:round}
@@ -11,11 +12,16 @@
 .float{animation:float 5s ease-in-out infinite;transform-origin:120px 96px}
 .beacon{fill:#b12d6c;stroke:#1d1d22;stroke-width:3;animation:beacon 1.6s ease-in-out infinite}
 .eyes{transform-box:fill-box;transform-origin:center;animation:blink 4.5s infinite}
-.flame{fill:#ff9b54;stroke:#1d1d22;stroke-width:2.5;stroke-linejoin:round;transform-box:fill-box;transform-origin:top center;animation:flame .35s ease-in-out infinite alternate}
+.flame{transform-box:fill-box;transform-origin:top center;animation:flame .35s ease-in-out infinite alternate}
+.fo{fill:#ff6a3d;stroke:#1d1d22;stroke-width:1.8;stroke-linejoin:round}.fm{fill:#ff9b54}.fc{fill:#ffe2a8}
+.flame path{transform-box:fill-box;transform-origin:center top}
+.fo{animation:flicker .13s ease-in-out infinite alternate}.fm{animation:flicker .1s ease-in-out infinite alternate-reverse}.fc{animation:flicker .08s ease-in-out infinite alternate}
+.h{fill:none;stroke:#1d1d22;stroke-width:1.1;stroke-linecap:round;opacity:.32}
 @keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-7px) rotate(-2deg)}}
 @keyframes beacon{0%,100%{fill-opacity:1}50%{fill-opacity:.35}}
 @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
 @keyframes flame{from{transform:scaleY(.75)}to{transform:scaleY(1.15)}}
+@keyframes flicker{from{transform:scale(.94,.88) skewX(-3deg)}to{transform:scale(1.05,1.08) skewX(3deg)}}
 @keyframes wave{0%{opacity:0}20%{opacity:1}60%,100%{opacity:0}}
 @keyframes tw{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.w{opacity:1}}
@@ -30,12 +36,13 @@
 <path class="l" d="M80 96h12M148 96h12"/>
 <rect class="p" x="18" y="74" width="62" height="44" rx="5"/><path class="g" d="M38.7 74v44M59.3 74v44M18 96h62"/>
 <rect class="p" x="160" y="74" width="62" height="44" rx="5"/><path class="g" d="M180.7 74v44M201.3 74v44M160 96h62"/>
-<rect class="b" x="92" y="62" width="56" height="66" rx="12"/><path class="l" d="M92 112h56"/>
+<rect class="b" x="92" y="62" width="56" height="66" rx="12"/><g clip-path="url(#shade)"><path class="h" d="M118 128L132 62M122 128L136 62M126 128L140 62M130 128L144 62M134 128L148 62M138 128L152 62M142 128L156 62M146 128L160 62M150 128L164 62M154 128L168 62M158 128L172 62"/></g><path class="l" d="M92 112h56"/>
 <circle cx="104" cy="120" r="2.2" fill="#1d1d22" opacity=".6"/><circle cx="136" cy="120" r="2.2" fill="#1d1d22" opacity=".6"/>
 <rect x="101" y="72" width="38" height="32" rx="8" fill="#1e2330" stroke="#1d1d22" stroke-width="3"/>
 <g class="eyes"><path d="M112 82v7M128 82v7" stroke="#7ff0d8" stroke-width="4" stroke-linecap="round"/></g>
 <path d="M113 94q7 6 14 0" fill="none" stroke="#7ff0d8" stroke-width="3" stroke-linecap="round"/>
 <circle cx="106.5" cy="95" r="2.6" fill="#f2777a" opacity=".85"/><circle cx="133.5" cy="95" r="2.6" fill="#f2777a" opacity=".85"/>
-<path class="b" d="M111 128h18l-4 10h-10z"/><path class="flame" d="M116 140q4 16 8 0z"/>
+<path class="b" d="M111 128h18l-4 10h-10z"/><path class="h" d="M122.4 129.8L126.6 132M121.4 132.6L125.4 134.8M120.4 135.4L124 137.2"/>
+<g class="flame"><path class="fo" d="M113.4 139C113 144 115 147 114.4 150C116 149.6 116.8 152 116.6 155C118 154 119 157 120 162C121 157 122 154 123.4 155C123.2 152 124 149.6 125.6 150C125 147 127 144 126.6 139Z"/><path class="fm" d="M115.2 139.4C115 144 116.6 147 116.4 150C117.6 149.8 118.6 152.5 120 156C121.4 152.5 122.4 149.8 123.6 150C123.4 147 125 144 124.8 139.4Z"/><path class="fc" d="M117.2 139.6C117.2 143 118.4 146 120 150C121.6 146 122.8 143 122.8 139.6Z"/></g>
 </g>
 </svg>
